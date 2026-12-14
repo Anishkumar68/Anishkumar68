@@ -17,8 +17,7 @@
 
 ## About Me
 
-Software Engineer with 3+ years of hands-on experience building scalable backend systems using Python, FastAPI, and AWS. I build production-ready APIs, serverless services, AI integrations, and e-[...]
-
+Software Engineer with 3+ years of hands-on experience building scalable backend systems using Python, FastAPI, and AWS. I build production-ready APIs, serverless services and AI integrated applications.
 ---
 
 ## Experience
